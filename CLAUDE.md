@@ -4,7 +4,9 @@ Thư mục và kho này dành riêng cho các phiên làm việc Tro-Ly-Family-W
 
 ## Kho lưu trữ
 - GitHub: https://github.com/Hoangminh142/Tro-Ly-Wellness.git (nhánh `main`)
-- Thư mục trên máy: `D:\Tro-Ly-Family-Wellness`
+- Thư mục trên máy (nơi lưu mặc định): `D:\Tro-Ly-Family-Wellness`
+- Google Drive: chỉ lưu khi người dùng nói rõ là cần đưa lên Drive, và chỉ ghi vào ổ `G:` trên máy (Drive for desktop).
+- Không dùng Connector Google Drive để lưu tệp, vì Connector gắn với tài khoản dùng chung.
 
 ## Cách làm việc
 - Trả lời bằng tiếng Việt, ngắn gọn, dễ hiểu.
