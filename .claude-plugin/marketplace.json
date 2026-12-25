@@ -1,0 +1,12 @@
+{
+  "name": "tro-ly",
+  "description": "Các gói quy trình dùng chung cho nhiều dự án",
+  "owner": { "name": "Tro-Ly" },
+  "plugins": [
+    {
+      "name": "xuong-du-an",
+      "source": "./goi/xuong-du-an",
+      "description": "Mở dự án, làm game ôn tập, kiểm tra và bàn giao, có agent điều phối"
+    }
+  ]
+}
