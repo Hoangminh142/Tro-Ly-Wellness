@@ -7,6 +7,11 @@
       "name": "xuong-du-an",
       "source": "./goi/xuong-du-an",
       "description": "Mở dự án, làm game ôn tập, kiểm tra và bàn giao, có agent điều phối"
+    },
+    {
+      "name": "doi-ngu-marketing",
+      "source": "./goi/doi-ngu-marketing",
+      "description": "Đội ngũ marketing video ngắn trọn gói, có audit độc lập"
     }
   ]
 }
